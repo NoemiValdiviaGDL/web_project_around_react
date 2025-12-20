@@ -1,0 +1,22 @@
+.popup__input_type_error {
+  border-bottom: 1px solid red;
+}
+.popup__error_visible {
+  box-sizing: border-box;
+  max-width: 358px;
+  color: red;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0%;
+  position: absolute;
+  margin-top: -29px;
+}
+@media (max-width: 600px) {
+  .popup__error_visible {
+    font-size: 10px;
+    max-width: 238px;
+  }
+}
